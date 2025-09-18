@@ -1,0 +1,219 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Website Maudy Ayunda</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+      background: #f9f9f9;
+    }
+    header {
+      background: #4CAF50;
+      color: white;
+      text-align: center;
+      padding: 20px;
+    }
+    header img {
+      width: 150px;
+      border-radius: 50%;
+      margin-bottom: 10px;
+    }
+    nav {
+      background: #333;
+      display: flex;
+      justify-content: center;
+    }
+    nav a {
+      color: white;
+      padding: 14px 20px;
+      text-decoration: none;
+      display: block;
+    }
+    nav a:hover {
+      background: #575757;
+    }
+    .container {
+      display: flex;
+      margin: 20px;
+    }
+    aside {
+      width: 25%;
+      background: #eee;
+      padding: 20px;
+      box-sizing: border-box;
+    }
+    aside h3 {
+      margin-top: 0;
+      color: #333;
+    }
+    aside ul {
+      list-style: none;
+      padding: 0;
+    }
+    aside ul li {
+      margin: 10px 0;
+    }
+    aside ul li a {
+      text-decoration: none;
+      color: #333;
+      font-weight: 500;
+    }
+    aside ul li a:hover {
+      color: #4CAF50;
+    }
+
+    /* === Tombol CTA Baru === */
+    .cta-button {
+      display: inline-block;
+      background-color: #4CAF50;
+      color: white;
+      padding: 12px 20px;
+      text-decoration: none;
+      border-radius: 6px;
+      font-weight: bold;
+      text-align: center;
+      margin-top: 10px;
+      transition: background-color 0.3s ease;
+      width: 100%;
+      box-sizing: border-box;
+    }
+    .cta-button:hover {
+      background-color: #3e8e41;
+      color: white;
+    }
+
+    main {
+      width: 75%;
+      background: white;
+      padding: 20px;
+      box-sizing: border-box;
+      box-shadow: 0 0 5px rgba(0,0,0,0.1);
+    }
+    main img {
+      max-width: 250px;
+      float: right;
+      margin: 10px;
+      border-radius: 10px;
+    }
+    footer {
+      background: #333;
+      color: white;
+      text-align: center;
+      padding: 15px;
+      margin-top: 20px;
+    }
+    h2 {
+      color: #4CAF50;
+    }
+
+    /* === Galeri === */
+    .gallery {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+      gap: 15px;
+      margin: 20px 0;
+    }
+    .gallery img {
+      width: 100%;
+      height: auto;
+      border-radius: 10px;
+      box-shadow: 0 2px 6px rgba(0,0,0,0.2);
+      object-fit: cover;
+    }
+
+    /* Link di dalam list */
+    main ul li a {
+      color: #4CAF50;
+      text-decoration: none;
+    }
+    main ul li a:hover {
+      text-decoration: underline;
+    }
+  </style>
+</head>
+<body>
+
+  <!-- HEADER -->
+  <header>
+    <img src="maudy 1.jpg" alt="Foto Maudy Ayunda">
+    <h1>Maudy Ayunda</h1>
+    <p>Aktris, Penyanyi, Penulis & Aktivis Pendidikan</p>
+  </header>
+
+  <!-- MAIN MENU -->
+  <nav>
+    <a href="#">Beranda</a>
+    <a href="#biografi">Profil</a>
+    <a href="#filmografi">Karya</a>
+    <a href="#galeri">Galeri</a>
+    <a href="#instagram">Instagram</a>
+  </nav>
+
+  <!-- KONTEN + SIDEBAR -->
+  <div class="container">
+    <!-- Sidebar -->
+    <aside>
+      <h3>Menu Samping</h3>
+      <ul>
+        <li><a href="#biografi">Biografi</a></li>
+        <li><a href="#filmografi">Filmografi</a></li>
+        <li><a href="#diskografi">Diskografi</a></li>
+        <li><a href="#buku">Buku</a></li>
+      </ul>
+
+      <h3>Tertarik Bekerja Sama?</h3>
+      <a href="form.html" class="cta-button">Kirim Permintaan Janji Temu</a>
+    </aside>
+
+    <!-- Konten Utama -->
+    <main>
+      <h2 id="biografi">Biografi</h2>
+      <img src="maudy 2.jpg" alt="Foto Maudy Ayunda">
+      <p>
+        Maudy Ayunda lahir di Jakarta pada 19 Desember 1994. 
+        Ia dikenal sebagai aktris, penyanyi, penulis, sekaligus aktivis pendidikan. 
+        Selain berkarier di dunia hiburan, Maudy juga menempuh pendidikan tinggi 
+        di Universitas Oxford (Filosofi, Politik, dan Ekonomi) dan melanjutkan studi di Stanford University.
+      </p>
+
+      <h2 id="filmografi">Filmografi</h2>
+      <ul>
+        <li>Perahu Kertas (2012)</li>
+        <li>Refrain (2013)</li>
+        <li>Habibie & Ainun 3 (2019)</li>
+      </ul>
+
+      <h2 id="diskografi">Diskografi</h2>
+      <ul>
+        <li><a href="https://youtu.be/mAR13pqouhc?si=rmtEaG3R86_z_pHh">Perahu Kertas</a></li>
+        <li><a href="https://youtu.be/EBH-wTfcYxc?si=Ef1aVJX-dJwJOvCA">Tiba-Tiba Cinta Datang</a></li>
+        <li><a href="https://youtu.be/D8nFvZEI6Ec?si=WlfKDusuhfA7iN2D">Untuk Apa</a></li>
+      </ul>
+
+      <h2 id="buku">Buku</h2>
+      <ul>
+        <li><a href="https://www.scribd.com/document/426536614/Dear-Tomorrow-Maudy-Ayunda">Dear Tomorrow (2018)</a></li>
+        <li>Refleksi tentang pendidikan, karier, dan kehidupan</li>
+      </ul>
+
+      <h2 id="galeri">Galeri</h2>
+      <div class="gallery">
+        <img src="maudy 3.jpg" alt="Foto Maudy Ayunda 1">
+        <img src="maudy 4.jpg" alt="Foto Maudy Ayunda 2">
+      </div>
+
+      <h2 id="instagram">Instagram</h2>
+      <p><a href="https://www.instagram.com/maudyayunda?igsh=MWtiYm53OXBtMWoxNg==">Ikuti Maudy di Instagram</a></p>
+    </main>
+  </div>
+
+  <!-- FOOTER -->
+  <footer>
+    <p>&copy; 2025 Website tentang Maudy Ayunda | Dibuat untuk Tugas Individu</p>
+  </footer>
+
+</body>
+</html>
